@@ -41,7 +41,8 @@ Run in the command line: flatpak run cc.arduino.IDE2
 	- XIAO ESP32-S3
 		- https://wiki.seeedstudio.com/SeeedStudio_XIAO_Series_Introduction/
 		- https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/
-	
+		- https://wiki.seeedstudio.com/xiao_esp32s3_pin_multiplexing/
+
 	- LittleFS Partition
 		- [Espressif's guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/partition-tables.html)
 		- electricalflux, from [Robert Kim](https://electricalflux.com/mcu-general/set-littlefs-partition-size-arduino-esp32)
@@ -57,6 +58,7 @@ Run in the command line: flatpak run cc.arduino.IDE2
 	- Earlephilhower's:
 		- [ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio/tree/master)
 		- [arduino-littlfs-upload](https://github.com/earlephilhower/arduino-littlefs-upload)
+	- TechTalkie's [Xiaozhi-for-XiaoESP32S3](https://github.com/TechTalkies/Xiaozhi-for-XiaoESP32S3)
 
 
 
