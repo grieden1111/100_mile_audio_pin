@@ -2,23 +2,26 @@
 This is a wearable, pre-recorded audio playback device that someone can wear for a run! The purpose for this is for my best friend, who is running 100 miles. They will be alone for most of it, so having a voice they can lean on when they need it is the goal!
 
 ## Getting Arduino running (debain, flatpak)
-Run in the command line: flatpak run cc.arduino.IDE2
+Run in the command line: flatpak run cc.arduino.E
 
 
-## New Direction using XIAO ESP32-S3 chip
-	For some reason, I could not understand the MISO line in the SPI protocol. Fortunately, after searching
-	for a chip that has onboard memory, the XIAO ESP32-S3 was incredibly compact and a better option overall!
-	So yay for failing in understanding MISO, as I found a much better chip for the audio pin.
-	
-	New plan for audio pin:
-	XIAO ESP32-S3 is the microcontroller and storage device for audio files. Will use the MAX 98357 amp
-	to power a 8 ohm speaker. A 3.7 li-ion or LiPo battery will power the project. I will solder all together, and use
-	hydrophobic audio mesh all around a 3D printed case to help ensure that any sweat/water will not take out the pin.	
+## Plan for the audio pin!
+	I have gotten simple tests of the libraries I will be using for this project working! So here are the small and  big picture plans that I still want to accomplish
+	- Finish working prototype on a breadboard:
+		- Finish working with a single button press to play a single track 
+		- Figure out logic for looping through multiple tracks
+	- Use a recycled gps watch to put all of the components inside:
+		- Will not use a perf board due to size constraints (using a perf board would make the esp32 + amp too large to put inside gps watch frame)
+		- Solder through-hole connections between the esp32, amp and speaker
+		- Lazily attach a button to the system (I would like to use the built-in buttons on the gps watch frame, need to figure that out)
+	- For fun: 
+		- Since I am using recycled watches with buttons/screens, I would like to use those built-in parts.
+		- Learn how to work with built-in parts, so the frame is completely intact.
+		- Potentially use the screen of the watch (might drain too much battery, but would be cool -> Maybe see how likely a hologram would be)
 
 ## Setting up LittleFS (Arduino)
 	LittleFS will be storing all audio files
 	- Seems that the esp32 by espressif on arduino ide installed LittleFS already as part of its [libraries](https://github.com/espressif/arduino-esp32)
-
 	Using LittleFs with ESP-IDF
 	- [Step 1](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/get-started/index.html)
 	- [Step 2](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/get-started/linux-setup.html#debian-based-linux-installation-via-apt)
@@ -60,20 +63,25 @@ Run in the command line: flatpak run cc.arduino.IDE2
 		- [arduino-littlfs-upload](https://github.com/earlephilhower/arduino-littlefs-upload)
 	- TechTalkie's [Xiaozhi-for-XiaoESP32S3](https://github.com/TechTalkies/Xiaozhi-for-XiaoESP32S3)
 
+## Issues I have encountered along the way
+	There have been many issues I have had, mainly hardware related.
+	- Connections were not stable, so learned how to solder most connections
+	- Wiring was an absolute pain. Luckily I own a multimeter, so I could sanity check connections.
+	- The battery + waterproofing is a big issue for my friend and I. We both are not confident in my abilities to create \n a waterproof enclosure, as well as a battery that would not blow up. So, this issue was remedied with using recylced gps watches! The frame would be plenty sturdy, I can learn how they kept the battery safe, and waterproofing would be less of an issue (since I would just need to waterproof where I opened up the enclosure).
 
 
 
 
 
+## New Direction using XIAO ESP32-S3 chip
+        For some reason, I could not understand the MISO line in the SPI protocol. Fortunately, after searching
+        for a chip that has onboard memory, the XIAO ESP32-S3 was incredibly compact and a better option overall!
+        So yay for failing in understanding MISO, as I found a much better chip for the audio pin.
 
-
-
-
-
-
-
-
-
+        New plan for audio pin:
+        XIAO ESP32-S3 is the microcontroller and storage device for audio files. Will use the MAX 98357 amp
+        to power a 8 ohm speaker. A 3.7 li-ion or LiPo battery will power the project. I will solder all together, and use
+        hydrophobic audio mesh all around a 3D printed case to help ensure that any sweat/water will not take out the pin.   
 
 
 
