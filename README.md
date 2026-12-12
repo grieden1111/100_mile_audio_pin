@@ -65,6 +65,20 @@ Run in the command line: flatpak run cc.arduino.E
 		- [arduino-littlfs-upload](https://github.com/earlephilhower/arduino-littlefs-upload)
 	- TechTalkie's [Xiaozhi-for-XiaoESP32S3](https://github.com/TechTalkies/Xiaozhi-for-XiaoESP32S3)
 	- Not a library, but Audacity's [Digital Audio Fundamentals](https://manual.audacityteam.org/man/digital_audio.html)
+## Audio Encoding with Audacity
+	- I am recording my audio on my phone, then sending the file to my computer.
+	- From my computer, import the audio file to audacity.
+	- Edit/trim/adjust whatever you want from the file.
+	- On the top bar -> File -> Export Audio -> save locally to computer(you can choose to also upload to cloud)
+	- Create a file name and folder to save the file
+	- (preliminary settings):
+		- Format : WAV
+		- Channels : Mono
+		- Sample Rate : 16000Hz
+		- Encoding : Signed 16-bit PCM
+	- Save audio!
+
+
 ## Issues I have encountered along the way
 	There have been many issues I have had, mainly hardware related.
 	- Connections were not stable, so learned how to solder most connections
